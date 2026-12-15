@@ -1,7 +1,8 @@
 # Motion-Claw
 A accelerometer controlled robotic claw, esp32 robotics system
 ------
-program flow
-<img width="878" height="662" alt="image" src="https://github.com/user-attachments/assets/3588b8b3-68dc-401c-9134-c3cc007a5a7d" />
+Block Diagram:
+<img width="1435" height="779" alt="zen_SOjnoeu7ny" src="https://github.com/user-attachments/assets/72eacec5-c23d-4e16-a3b2-7e35fdade0f0" />
 ------
+
 
